@@ -1700,7 +1700,7 @@ $('#root').append(h('div', { class: 'app' }, header, jobBar, h('div', { class: '
 
 function syncChrome() {
   subEl.textContent = S.view === 'grid' ? '' : '• ' + toolById(S.view).label
-  document.title = S.view === 'grid' ? 'PDF Bubble' : toolById(S.view).label + ' • PDF Bubble'
+  document.title = S.view === 'grid' ? 'Dokumen Editor' : toolById(S.view).label + ' • Dokumen Editor'
   themeBtn.replaceChildren(ic(dark ? 'sun' : 'moon', 18))
   for (const [id, b] of navItems) b.classList.toggle('on', S.view === id)
   const n = S.files.length
